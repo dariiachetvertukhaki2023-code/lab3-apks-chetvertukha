@@ -1,0 +1,23 @@
+# Quartus Prime
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.sld
+*.pin
+*.sof
+*.pof
+# GHDL / симуляція
+*.cf
+*.o
+*.vcd
+*.ghw
+work/
